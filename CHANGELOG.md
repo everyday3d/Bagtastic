@@ -1,5 +1,16 @@
 # LazyBags changelog
 
+## 0.3.8
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- **Trinkets** have their own section.
+- **`/lb debug`:** prints your version and any errors from the addon since you logged in, ready to screenshot for a bug report.
+
+### Fixed
+- Gear you take off no longer shows as a new item.
+
 ## 0.3.7
 
 ### Changed

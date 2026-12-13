@@ -34,3 +34,8 @@ All your bags in one window, for WoW Forever.
 A green arrow at the top of your bags tells you when there is an update. It learns this from other LazyBags users in your group or guild.
 
 Forever Lazy has these bags built in. With both installed, LazyBags stays out of the way.
+
+## Something not working?
+
+Type `/lb debug` in chat. It prints your version and any errors from this addon since you logged in. Do the thing that goes wrong, then type it. Screenshot the lines and send them with your report.
+
