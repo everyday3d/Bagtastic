@@ -1,5 +1,10 @@
 # LazyBags changelog
 
+## 0.4.1
+
+### Changed
+- The gray items section is called **Junk** again.
+
 ## 0.4.0
 
 ### New

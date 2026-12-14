@@ -306,7 +306,7 @@ local CATS = {
     { key = "bags",    text = "Bags" },
     { key = "key",     text = "Keys" },
     { key = "misc",    text = "Misc" },
-    { key = "junk",    text = "Gray" },
+    { key = "junk",    text = "Junk" },
 }
 local function CatMatch(info, bag, slot)
     if not catFilter or catFilter == "all" then return true end
@@ -1166,7 +1166,7 @@ end
 local function HeaderClick(h, button)
     local held = CursorItem()
     if held then
-        if h.custom and GetItemInfo and select(3, GetItemInfo(held)) == 0 then Print(L("gray items always stay under Gray")) end
+        if h.custom and GetItemInfo and select(3, GetItemInfo(held)) == 0 then Print(L("grey items always stay under Junk")) end
         addon.BagCatPut(held, h.custom)
         if ClearCursor then ClearCursor() end
     elseif button == "RightButton" then
