@@ -1,5 +1,15 @@
 # LazyBags changelog
 
+## 0.4.0
+
+### New
+- **New style bags:** a named list of categories down the left, each with its count. Click one to see only that kind, and the window stays the same size. Prefer it the old way? Choose "Style: old" in the `...` settings.
+- **Items are filed by what they are:** Weapons and Armor, Food & drink, Potions, Elixirs & flasks, Scrolls, Bandages, Cloth, Leather, Metal & stone, Herbs, Enchanting and more.
+- **Library books:** a category that lists all 40 books for the Stormwind librarians, with a green check on the ones you have handed in and a count of how many you have completed. Books in your bags that are waiting to be handed in pulse gold.
+
+### Changed
+- The Junk section is now called **Gray**.
+
 ## 0.3.8
 
 Fully restart the game after updating (this version adds a new file).
