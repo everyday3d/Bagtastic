@@ -1,5 +1,12 @@
 # LazyBags changelog
 
+## 0.4.2
+
+Fully restart the game after updating.
+
+### New
+- After an update, what changed is shown in chat, once.
+
 ## 0.4.1
 
 ### Changed
