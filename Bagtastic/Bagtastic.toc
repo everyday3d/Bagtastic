@@ -1,14 +1,14 @@
 ## Interface: 16001
-## Title: LazyBags
+## Title: Bagtastic
 ## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
-## Version: 0.4.2
-## X-Whats-New: 0.4.2 | After an update, what changed now shows here in chat.
+## Version: 0.5.0
+## X-Whats-New: 0.5.0 | LazyBags is now Bagtastic, with a new logo. Your settings came along.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1852495
-## IconTexture: Interface\AddOns\LazyBags\media\icon
-## SavedVariables: LazyBagsDB, LazyBagsSeen
-## OptionalDeps: ForeverLazy, Bagnon
+## IconTexture: Interface\AddOns\Bagtastic\media\icon
+## SavedVariables: BagtasticDB, BagtasticSeen, LazyBagsDB, LazyBagsSeen
+## OptionalDeps: ForeverLazy, Bagnon, LazyBags
 
 Debug.lua
 Core.lua

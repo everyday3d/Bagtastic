@@ -2,12 +2,12 @@
 local ADDON, ns = ...
 local addon = ns.addon
 
-local panel = CreateFrame("Frame", "LazyBags_Options", UIParent)
-panel.name = "LazyBags"
+local panel = CreateFrame("Frame", "Bagtastic_Options", UIParent)
+panel.name = "Bagtastic"
 panel:Hide()
 
 local CHECKS = {
-    { "Use LazyBags for the bag keys and buttons",
+    { "Use Bagtastic for the bag keys and buttons",
         function(db) return db.bagsReplace == true end,
         function(db, v) db.bagsReplace = v or nil; if addon.BagSyncWrappers then addon.BagSyncWrappers(true) end end },
     { "New items glow until I have looked at them",
@@ -22,7 +22,7 @@ local CHECKS = {
     { "... and on my other characters and in guild banks",
         function(db) return db.itemTooltipAlts ~= false end,
         function(db, v) db.itemTooltipAlts = v end },
-    { "Keep protected items safe from vendors (/lb keep)",
+    { "Keep protected items safe from vendors (/bt keep)",
         function(db) return db.keepOn ~= false end,
         function(db, v) db.keepOn = v end },
     { "Sell grey items when I open a vendor",
@@ -47,7 +47,7 @@ function addon.OptionsRefresh()
     for i, box in ipairs(boxes) do box:SetChecked(CHECKS[i][2](db)) end
     note:SetText(addon.bagsQuiet
         and "Forever Lazy is installed, so its bags are in charge and these settings are resting."
-        or "/lb opens your bags. The \"...\" button on the bag window has the look and layout settings.")
+        or "/bt opens your bags. The \"...\" button on the bag window has the look and layout settings.")
 end
 
 local function Button(text, y, fn)
@@ -64,7 +64,7 @@ local function Build()
     built = true
     local title = panel:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
     title:SetPoint("TOPLEFT", 16, -16)
-    title:SetText("LazyBags")
+    title:SetText("Bagtastic")
     note = panel:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
     note:SetPoint("TOPLEFT", 16, -40)
     local y = -62
@@ -92,7 +92,7 @@ panel:SetScript("OnShow", function() Build(); addon.OptionsRefresh() end)
 
 local category
 if Settings and Settings.RegisterCanvasLayoutCategory then
-    category = Settings.RegisterCanvasLayoutCategory(panel, "LazyBags")
+    category = Settings.RegisterCanvasLayoutCategory(panel, "Bagtastic")
     Settings.RegisterAddOnCategory(category)
 elseif InterfaceOptions_AddCategory then
     InterfaceOptions_AddCategory(panel)

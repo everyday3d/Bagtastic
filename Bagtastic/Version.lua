@@ -1,12 +1,12 @@
--- A green "Update available" arrow at the top of the bag window. An addon cannot ask CurseForge anything, so LazyBags learns of a
+-- A green "Update available" arrow at the top of the bag window. An addon cannot ask CurseForge anything, so Bagtastic learns of a
 -- newer version from other players who have one: only the version number travels, as a hidden message to my group and guild.
---   /lb version      which one I am running       /lb arrow      show or hide a sample of the arrow
+--   /bt version      which one I am running       /bt arrow      show or hide a sample of the arrow
 local ADDON, ns = ...
 local addon = ns.addon
 if addon.bagsQuiet then return end          -- beside Forever Lazy, which has its own version note
 local Print = addon.Print
 
-local PREFIX = "LAZYBAGSVER"
+local PREFIX = "BAGTASTICVER"
 
 local function MyVersion()
     local get = (C_AddOns and C_AddOns.GetAddOnMetadata) or GetAddOnMetadata
@@ -50,12 +50,12 @@ function addon.DecorateBagWindow(frame)
         text:SetTextColor(0.3, 1, 0.35)
         b:SetScript("OnEnter", function(self)
             GameTooltip:SetOwner(self, "ANCHOR_TOP")
-            GameTooltip:AddLine("LazyBags " .. tostring(Newer()) .. " is out", 0.3, 1, 0.35)
+            GameTooltip:AddLine("Bagtastic " .. tostring(Newer()) .. " is out", 0.3, 1, 0.35)
             GameTooltip:AddLine("You have " .. MyVersion() .. ". Update it in the CurseForge app. Click to put the web address in chat.", 1, 1, 1, true)
             GameTooltip:Show()
         end)
         b:SetScript("OnLeave", function() GameTooltip:Hide() end)
-        b:SetScript("OnClick", function() Print("curseforge.com/wow/addons/lazybags") end)
+        b:SetScript("OnClick", function() Print("curseforge.com/wow/addons/bagtastic") end)
         frame.lbUpdate = b
     end
     b:Show()
@@ -118,11 +118,11 @@ end)
 local prev = addon.HandleExtraCommand
 function addon:HandleExtraCommand(cmd, rest)
     if cmd == "version" then
-        Print("version " .. MyVersion() .. (addon.newerVersion and (". " .. addon.newerVersion .. " is out: curseforge.com/wow/addons/lazybags") or ""))
+        Print("version " .. MyVersion() .. (addon.newerVersion and (". " .. addon.newerVersion .. " is out: curseforge.com/wow/addons/bagtastic") or ""))
         return true
     elseif cmd == "arrow" then
         sample = not sample
-        Print(sample and "sample update arrow on: open your bags to see it (/lb arrow again hides it)" or "sample update arrow off")
+        Print(sample and "sample update arrow on: open your bags to see it (/bt arrow again hides it)" or "sample update arrow off")
         Redraw()
         return true
     end

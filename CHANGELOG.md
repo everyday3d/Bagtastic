@@ -1,4 +1,12 @@
-# LazyBags changelog
+# Bagtastic changelog (formerly LazyBags)
+
+## 0.5.0
+
+Fully restart the game after updating.
+
+### Changed
+- LazyBags is now Bagtastic, with a new logo. Your settings and what each character carries come along. The commands are now /bt and /bagtastic.
+- If the old LazyBags is still installed, Bagtastic says so and waits: remove the LazyBags folder from your AddOns folder.
 
 ## 0.4.2
 
