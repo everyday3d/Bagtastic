@@ -1,6 +1,11 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.5.2", changes = {
+        "An error when the \"Bags full? Toss this\" window looked through your bags.",
+        "Item names and vendor prices are read correctly, so grey-selling totals and the toss list work.",
+        "No more \"bag slot textures showing\" line in chat.",
+    } },
     { version = "0.5.1", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /bt new.",
@@ -32,8 +37,5 @@ ns.NewsData = {
     } },
     { version = "0.3.7", changes = {
         "Faster auto loot is on to start with. Loot windows empty the moment they open. Untick it in the options, or type /lb fastloot off. It needs the game's own Auto Loot turned on.",
-    } },
-    { version = "0.3.6", changes = {
-        "Money: your gold, silver and copper show with their little coin icons on every character. A character running only LazyBags showed the amount as one long number of copper.",
     } },
 }

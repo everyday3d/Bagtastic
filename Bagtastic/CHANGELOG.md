@@ -1,5 +1,12 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.5.2
+
+### Fixed
+- An error when the "Bags full? Toss this" window looked through your bags.
+- Item names and vendor prices are read correctly, so grey-selling totals and the toss list work.
+- No more "bag slot textures showing" line in chat.
+
 ## 0.5.1
 
 Fully restart the game after updating (this version adds a new file).

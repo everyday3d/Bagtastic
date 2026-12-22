@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Bagtastic
 ## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
-## Version: 0.5.1
-## X-Whats-New: 0.5.1 | One What's new window for all of my addons: type /bt new. Restart the game.
+## Version: 0.5.2
+## X-Whats-New: 0.5.2 | Fixed the Bags full? Toss this error.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1852495
