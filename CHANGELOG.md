@@ -1,5 +1,10 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.5.3
+
+### Fixed
+- The bag window now draws when you open it during a fight. Before, you could be left with just the game's backpack.
+
 ## 0.5.2
 
 ### Fixed

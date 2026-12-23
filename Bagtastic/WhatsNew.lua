@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.5.3", changes = {
+        "The bag window now draws when you open it during a fight.",
+    } },
     { version = "0.5.2", changes = {
         "An error when the \"Bags full? Toss this\" window looked through your bags.",
         "Item names and vendor prices are read correctly, so grey-selling totals and the toss list work.",
