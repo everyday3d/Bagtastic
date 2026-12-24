@@ -1,5 +1,11 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.8.0
+
+### New
+- Hover the money in the bags to see what each of your characters has, and the total. A character's amount shows once you have logged in on it.
+
+
 ## 0.7.0
 
 ### New

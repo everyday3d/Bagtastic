@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.8.0", changes = {
+        "Hover the money in the bags to see what each of your characters has, and the total. A character's amount shows once you have logged in on it.",
+    } },
     { version = "0.7.0", changes = {
         "Shift-click a stack in the bags and a split box opens: 1, 5, 10, half or any amount, and the new stack goes straight into an empty slot.",
         "After you split a stack, auto sort waits until you close the bags.",
@@ -29,8 +32,5 @@ ns.NewsData = {
     { version = "0.4.2", changes = {
         "Fully restart the game after updating.",
         "After an update, what changed is shown in chat, once.",
-    } },
-    { version = "0.4.1", changes = {
-        "The gray items section is called Junk again.",
     } },
 }
