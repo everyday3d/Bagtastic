@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Bagtastic
 ## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
-## Version: 0.6.0
-## X-Whats-New: 0.6.0 | Polestar's quest item marks show in the bags.
+## Version: 0.7.0
+## X-Whats-New: 0.7.0 | Shift-click a stack to split it into an empty slot.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1852495

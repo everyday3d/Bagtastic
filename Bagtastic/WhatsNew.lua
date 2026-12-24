@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.7.0", changes = {
+        "Shift-click a stack in the bags and a split box opens: 1, 5, 10, half or any amount, and the new stack goes straight into an empty slot.",
+        "After you split a stack, auto sort waits until you close the bags.",
+    } },
     { version = "0.6.0", changes = {
         "With Polestar installed, its quest item marks show on the items in the bag window.",
     } },
@@ -28,11 +32,5 @@ ns.NewsData = {
     } },
     { version = "0.4.1", changes = {
         "The gray items section is called Junk again.",
-    } },
-    { version = "0.4.0", changes = {
-        "New style bags: a named list of categories down the left, each with its count. Click one to see only that kind, and the window stays the same size. Prefer it the old way? Choose \"Style: old\" in the ... settings.",
-        "Items are filed by what they are: Weapons and Armor, Food & drink, Potions, Elixirs & flasks, Scrolls, Bandages, Cloth, Leather, Metal & stone, Herbs, Enchanting and more.",
-        "Library books: a category that lists all 40 books for the Stormwind librarians, with a green check on the ones you have handed in and a count of how many you have completed. Books in your bags that are waiting to be handed in pulse gold.",
-        "The Junk section is now called Gray.",
     } },
 }
