@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.9.0", changes = {
+        "The options page has a new look: a title band, a switch for each setting and teal buttons.",
+        "Fully quit and restart the game after updating (there is a new file).",
+    } },
     { version = "0.8.0", changes = {
         "Hover the money in the bags to see what each of your characters has, and the total. A character's amount shows once you have logged in on it.",
     } },
@@ -28,9 +32,5 @@ ns.NewsData = {
         "Fully restart the game after updating.",
         "LazyBags is now Bagtastic, with a new logo. Your settings and what each character carries come along. The commands are now /bt and /bagtastic.",
         "If the old LazyBags is still installed, Bagtastic says so and waits: remove the LazyBags folder from your AddOns folder.",
-    } },
-    { version = "0.4.2", changes = {
-        "Fully restart the game after updating.",
-        "After an update, what changed is shown in chat, once.",
     } },
 }
