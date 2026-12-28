@@ -1,5 +1,24 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.11.0
+
+Fully quit and restart the game after updating (there are new files).
+
+### New
+- The Character button opens a list of your characters. Pick one to see their bags, bank or mail, and which library books they have handed in.
+- Bags, Bank and Mail tabs on the bag window.
+- Drag an item onto any category heading to file it there.
+- A Leftovers button opens the list of quest items you no longer need in its own window.
+- Recipes and patterns say which of your characters can learn them, which cannot yet and which already know them. Log in on each character once.
+
+### Changed
+- The bag settings menu is rebuilt, the older windows are restyled and corners are properly round.
+- The bank view keeps the window's size, and a saved bank is sorted into categories.
+- Characters are listed by their full name.
+
+### Fixed
+- The Character button could say there were no other characters when there were.
+
 ## 0.10.0
 
 ### New

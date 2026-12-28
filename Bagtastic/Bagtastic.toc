@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Bagtastic
 ## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
-## Version: 0.10.0
-## X-Whats-New: 0.10.0 | Find and delete leftover quest items: /bt leftover.
+## Version: 0.11.0
+## X-Whats-New: 0.11.0 | See your other characters from the bags, drag things between categories. Restart the game.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1852495
