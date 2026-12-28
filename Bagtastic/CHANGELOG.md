@@ -1,5 +1,13 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.10.0
+
+### New
+- Leftover quest items: a list of the ones you no longer need, ready to delete (/bt leftover).
+
+### Changed
+- Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.
+
 ## 0.9.0
 
 ### Changed
