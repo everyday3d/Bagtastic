@@ -1,5 +1,10 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.11.1
+
+### Fixed
+- The game's own bag no longer flashes on screen before ours when you press B.
+
 ## 0.11.0
 
 Fully quit and restart the game after updating (there are new files).

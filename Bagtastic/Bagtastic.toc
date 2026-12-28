@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Bagtastic
 ## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
-## Version: 0.11.0
-## X-Whats-New: 0.11.0 | See your other characters from the bags, drag things between categories. Restart the game.
+## Version: 0.11.1
+## X-Whats-New: 0.11.1 | No more flash of the game bag when you press B.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1852495

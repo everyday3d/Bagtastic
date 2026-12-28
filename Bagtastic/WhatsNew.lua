@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.11.1", changes = {
+        "The game's own bag no longer flashes on screen before ours when you press B.",
+    } },
     { version = "0.11.0", changes = {
         "Fully quit and restart the game after updating (there are new files).",
         "The Character button opens a list of your characters. Pick one to see their bags, bank or mail, and which library books they have handed in.",
@@ -33,10 +36,5 @@ ns.NewsData = {
     } },
     { version = "0.5.3", changes = {
         "The bag window now draws when you open it during a fight. Before, you could be left with just the game's backpack.",
-    } },
-    { version = "0.5.2", changes = {
-        "An error when the \"Bags full? Toss this\" window looked through your bags.",
-        "Item names and vendor prices are read correctly, so grey-selling totals and the toss list work.",
-        "No more \"bag slot textures showing\" line in chat.",
     } },
 }
