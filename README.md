@@ -13,6 +13,7 @@ All your bags in one window, for WoW Forever. (Bagtastic was called LazyBags; yo
 - Click a heading to fold it away
 - Quality borders, quest item borders, item level on gear, and a glow on new items
 - Your bank beside your bags, with the bank bag slots
+- At the banker: Alike Items puts in what the bank already holds a stack of, and Leftovers lists finished quest items in the bank
 - Look through your other characters' bags, bank and mail
 - Item tooltips that count what you have, and where
 - Protect items from being sold by mistake

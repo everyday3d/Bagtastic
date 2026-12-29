@@ -1,6 +1,11 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.12.0", changes = {
+        "An Alike Items button on the bank window: it puts in everything that matches a stack already in your bank. Point at it first and those things light up in your bags. Anything on your keep list stays with you.",
+        "A Leftovers button on the bank window: the finished quest items sitting in your bank, ready to delete.",
+        "The bank window no longer shows your money; your bags beside it already do.",
+    } },
     { version = "0.11.1", changes = {
         "The game's own bag no longer flashes on screen before ours when you press B.",
     } },
@@ -33,8 +38,5 @@ ns.NewsData = {
     } },
     { version = "0.6.0", changes = {
         "With Polestar installed, its quest item marks show on the items in the bag window.",
-    } },
-    { version = "0.5.3", changes = {
-        "The bag window now draws when you open it during a fight. Before, you could be left with just the game's backpack.",
     } },
 }
