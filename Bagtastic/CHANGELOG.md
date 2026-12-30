@@ -1,5 +1,10 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.12.1
+
+### Fixed
+- Holding Shift now turns faster auto loot off for that corpse, as it does for the game's own.
+
 ## 0.12.0
 
 ### New

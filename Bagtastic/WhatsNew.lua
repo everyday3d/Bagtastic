@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.12.1", changes = {
+        "Holding Shift now turns faster auto loot off for that corpse, as it does for the game's own.",
+    } },
     { version = "0.12.0", changes = {
         "An Alike Items button on the bank window: it puts in everything that matches a stack already in your bank. Point at it first and those things light up in your bags. Anything on your keep list stays with you.",
         "A Leftovers button on the bank window: the finished quest items sitting in your bank, ready to delete.",
@@ -35,8 +38,5 @@ ns.NewsData = {
     { version = "0.7.0", changes = {
         "Shift-click a stack in the bags and a split box opens: 1, 5, 10, half or any amount, and the new stack goes straight into an empty slot.",
         "After you split a stack, auto sort waits until you close the bags.",
-    } },
-    { version = "0.6.0", changes = {
-        "With Polestar installed, its quest item marks show on the items in the bag window.",
     } },
 }
