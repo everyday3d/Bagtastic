@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Bagtastic
 ## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
-## Version: 0.12.1
+## Version: 0.13.0
 ## X-Whats-New: 0.12.1 | Holding Shift now turns faster auto loot off.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later

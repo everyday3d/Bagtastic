@@ -4,7 +4,7 @@
 
 All your bags in one window, for WoW Forever. (Bagtastic was called LazyBags; your settings come along.)
 
-- One window for every bag, sorted into sections, with a search box, free slots and money
+- One window for every bag, sorted into sections, with a smart search (names, or words like epic, food, boe and ring), free slots and money
 - A category list down the left: click one to see only that kind (or switch to the old style)
 - Items filed by what they are, with grays in their own section
 - A library book checklist: which of the 40 you have handed in, and which are waiting in your bags

@@ -1,5 +1,11 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.13.0
+
+### New
+- Smart search: type what a thing is, not just its name, such as epic, food, boe, soulbound, ring or quest.
+- Put words together to narrow it down, such as rare ring. Hover over the search box for examples.
+
 ## 0.12.1
 
 ### Fixed
