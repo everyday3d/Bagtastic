@@ -1,5 +1,10 @@
 # Bagtastic changelog (formerly LazyBags)
 
+## 0.14.0
+
+### New
+- While you search, what matches moves to the top of the bag, with everything else under it, dimmed. Clear the box and every item is back where it was. During a fight the matches light up where they are.
+
 ## 0.13.0
 
 ### New

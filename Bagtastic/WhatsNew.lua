@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.14.0", changes = {
+        "While you search, what matches moves to the top of the bag, with everything else under it, dimmed. Clear the box and every item is back where it was. During a fight the matches light up where they are.",
+    } },
     { version = "0.13.0", changes = {
         "Smart search: type what a thing is, not just its name, such as epic, food, boe, soulbound, ring or quest.",
         "Put words together to narrow it down, such as rare ring. Hover over the search box for examples.",
@@ -35,8 +38,5 @@ ns.NewsData = {
     { version = "0.9.0", changes = {
         "The options page has a new look: a title band, a switch for each setting and teal buttons.",
         "Fully quit and restart the game after updating (there is a new file).",
-    } },
-    { version = "0.8.0", changes = {
-        "Hover the money in the bags to see what each of your characters has, and the total. A character's amount shows once you have logged in on it.",
     } },
 }

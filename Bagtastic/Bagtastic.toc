@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Bagtastic
 ## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
-## Version: 0.13.0
-## X-Whats-New: 0.13.0 | Smart search: type epic, food, boe, ring or quest.
+## Version: 0.14.0
+## X-Whats-New: 0.14.0 | What you search for moves to the top of the bag.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1852495
